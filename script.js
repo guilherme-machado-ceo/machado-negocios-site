@@ -252,7 +252,7 @@ function submitForm(event) {
     // Abre cliente de e-mail como fallback
     const subject  = encodeURIComponent(form.querySelector('#contact-subject')?.value || 'Contato via site');
     const body     = encodeURIComponent(`Nome: ${name}\nEmail: ${email}\n\n${message}`);
-    window.location.href = `mailto:contato@lessamachado.com.br?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:lessamachadonegociosecia@gmail.com?subject=${subject}&body=${body}`;
 }
 
 /* ============================================================
